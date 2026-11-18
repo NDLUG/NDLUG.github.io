@@ -18,8 +18,7 @@ title = "NDLUG"
 | 11/4  | 7:00pm | 303 Cushing | [Virtual Private Servers & Network Attached Storage](meetings/vps-and-nas)   | [sudo](https://sam.neisewander.com)                          |
 | 11/4  | 7:00pm | 303 Cushing | Student Mixer feat. [Subra Kumaraswamy](https://www.linkedin.com/in/subrak/) | -                                                            |
 | 11/11 | 7:00pm | 303 Cushing | Spring 2027 Course Review                                                    | -                                                            |
-| 11/18 | 7:00pm | 303 Cushing | Data Sovereignty                                                             | [bob_tables](https://xkcd.com/327/)                          |
-| 11/23 | 7:00pm | 303 Cushing | FOSS Hall of Fame ft. Terry Davis                                            | -                                                            |
+| 11/19 | 7:00pm | 303 Cushing | Data Sovereignty                                                             | [bob_tables](https://xkcd.com/327/)                          |
 | 12/2  | 7:00pm | 303 Cushing | Esoteric Programming Languages                                               | [henryj099](https://henryjochaniewicz.com/)                  |
 | 12/8  | 7:00pm | 303 Cushing | Webapps                                                                      | [Joshua Tighe](https://www.joshuatighe.dev/)                 |
 
