@@ -72,7 +72,7 @@ Guidelines]({{<ref "/club-resources/contribution-guidelines">}})
 
 | Position                          | Member                                            | Notes                                                                                       |
 | --------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Advisor                           | [pnutzh4x0r](https://pnutz.h4x0r.space/)          | clicking on trees                                                                           |
+| Advisor                           | [pnutzh4x0r](https://pnutz.h4x0r.space/)          | ~~clicking on trees~~                                                                       |
 | Prez                              | [sudo](https://sam.neisewander.com)               | linux larper                                                                                |
 | Secretary                         | [abcdsweatshirt](https://aynmk7.github.io/site/)  | poster design goat                                                                          |
 | Assistant to the Regional Manager | [henryj099](https://henryjochaniewicz.com/)       | tired of [sudo](https://sam.neisewander.com)'s bullshit                                     |
