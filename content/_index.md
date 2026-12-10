@@ -4,22 +4,8 @@ title = "NDLUG"
 
 ## Schedule
 
-> Dates, times, and locations subject to change. Please see the
-> [LUG Google Calendar](https://calendar.google.com/calendar/u/0?cid=Y19hMmMzYzQ3YzdiZTc2YjI2YWU0NWZkZGU4OGZhMTllZmVkNmY4MjhkODQ5Njk0NjNlOWY4OWRmZjgwMzcxYjZkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
-> for the most up-to-date information.
-
-| Date  | Time   | Location    | Topic                                                                        | Presenter(s)                                                 |
-| ----- | ------ | ----------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| 9/16  | 7:00pm | 303 Cushing | [Welcome Meeting](meetings/welcome-fa26)                                     | [sudo](https://sam.neisewander.com)                          |
-| 9/22  | 5:30pm | 303 Cushing | Memory Forensics (feat. [Volexity](https://www.volexity.com/))               | Brennan Gould, Melka Konshie, Kerry Goodwine, Elizabeth Link |
-| 9/30  | 7:30pm | 303 Cushing | [Distros 101](meetings/distros-101)                                          | [whgriff](https://whgriff.com)                               |
-| 10/7  | 7:00pm | 303 Cushing | What is Free Open Source Software?                                           | [bob_tables](https://xkcd.com/327/)                          |
-| 10/28 | 7:00pm | 303 Cushing | [Embedded Linux: Yocto Project](meetings/yocto-project)                      | [bforseth](https://brandonfors.github.io/PersonalSite/)      |
-| 11/4  | 7:00pm | 303 Cushing | [Virtual Private Servers & Network Attached Storage](meetings/vps-and-nas)   | [sudo](https://sam.neisewander.com)                          |
-| 11/4  | 7:00pm | 303 Cushing | Student Mixer feat. [Subra Kumaraswamy](https://www.linkedin.com/in/subrak/) | -                                                            |
-| 11/11 | 7:00pm | 303 Cushing | Spring 2027 Course Review                                                    | -                                                            |
-| 11/19 | 7:00pm | 303 Cushing | Data Sovereignty                                                             | [bob_tables](https://xkcd.com/327/)                          |
-| 12/2  | 7:00pm | 303 Cushing | Esoteric Programming Languages                                               | [henryj099](https://henryjochaniewicz.com/)                  |
+Thanks for a great fa26 semester! cya in the Spring <3
+- sudo
 
 ## About
 
