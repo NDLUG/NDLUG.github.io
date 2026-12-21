@@ -48,7 +48,7 @@ account on a "homeserver", a self-hosted instance of Matrix that joins a
 federated network of other homeservers. LUG hosts a homeserver at
 `matrix.ndlug.org`. Here's how to make an account:
 
-1. Choose a Matrix **client**. We recommend Sable or Element.
+1. Choose a Matrix **client**. We recommend [Sable](https://app.sable.moe/login?server=matrix.ndlug.org) or [Element](https://element.ndlug.org/#/welcome).
 2. Using your client, create a new account using the homeserver `matrix.ndlug.org`. Only use a username and password; the LUG homeserver does not support email.
 3. Save your **recovery key** and **password** in your password manager.
 4. Join our Matrix space at `#lug-community:matrix.ndlug.org`.
