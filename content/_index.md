@@ -46,16 +46,16 @@ We also chat online on Matrix. Matrix is a federated, open-source messaging
 platform similar to Slack or Discord. To chat on Matrix, you have to make an
 account on a "homeserver", a self-hosted instance of Matrix that joins a
 federated network of other homeservers. LUG hosts a homeserver at
-`matrix.ndlug.org`. You can create an account and chat on our server using a
-client application, such as Element. LUG hosts an Element instance at
-`element.ndlug.org`.
+`matrix.ndlug.org`. Here's how to make an account:
 
-TL;DR make an account on our homeserver:
-[element.ndlug.org](https://element.ndlug.org)
+1. Choose a Matrix **client**. We recommend Sable or Element.
+2. Using your client, create a new account using the homeserver `matrix.ndlug.org`. Only use a username and password; the LUG homeserver does not support email.
+3. Save your **recovery key** and **password** in your password manager.
+4. Join our Matrix space at `#lug-community:matrix.ndlug.org`.
+
+## Minecraft
 
 Join our Minecraft server at `minecraft3.ndlug.org`!
-
-- The server is behind a whitelist. Please email the president your username.
 
 ## LLM Disclosure
 
